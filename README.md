@@ -39,16 +39,23 @@ Bind 3- and 4-finger touchpad swipes to actions like show desktop, workspace swi
 
 ## 📦 Installation
 
+Install the published extension from the [GNOME Extensions website](https://extensions.gnome.org/extension/11785/gesturify/)
+or find **Gesturify** in the GNOME Extension Manager app.
+
+### Install a local build
+
+From a checkout of this repository, run:
 ```bash
 git clone https://github.com/gianlucasquarcia/Gesturify.git && cd Gesturify
-make install                      # copies to ~/.local/share/gnome-shell/extensions
-# log out and back in (Wayland), then:
+make install
+# Log out and back in (Wayland), then enable it:
 gnome-extensions enable gesturify@gianlucasquarcia.github.io
 ```
 
-Open the settings with `gnome-extensions prefs gesturify@gianlucasquarcia.github.io` (or from the Extensions app).
-`make pack` builds `gesturify@gianlucasquarcia.github.io.shell-extension.zip`, which can be installed with
-`gnome-extensions install --force <zip>` or uploaded to [extensions.gnome.org](https://extensions.gnome.org/).
+`make install` copies the local build to `~/.local/share/gnome-shell/extensions`. Alternatively, create and install a
+local package with `make pack` followed by
+`gnome-extensions install --force gesturify@gianlucasquarcia.github.io.shell-extension.zip`.
+Open settings with `gnome-extensions prefs gesturify@gianlucasquarcia.github.io` or from the Extensions app.
 
 ## ⚠️ Notes & limitations
 
